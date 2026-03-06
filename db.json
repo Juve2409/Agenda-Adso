@@ -1,0 +1,12 @@
+{
+  "contactos": [
+    {
+      "id": "bfb4",
+      "nombre": "Juvelly",
+      "telefono": "1234567891",
+      "correo": "maria@sena.edu.co",
+      "empresa": "Haceb",
+      "etiqueta": "Aprendiz"
+    }
+  ]
+}
