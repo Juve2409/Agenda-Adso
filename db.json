@@ -1,10 +1,18 @@
 {
   "contactos": [
     {
-      "id": "bfb4",
       "nombre": "Juvelly",
       "telefono": "1234567891",
-      "correo": "maria@sena.edu.co",
+      "correo": "Juve@sena.edu.co",
+      "empresa": "Haceb",
+      "etiqueta": "Aprendiz",
+      "id": "bfb4"
+    },
+    {
+      "id": "d321",
+      "nombre": "Juvelly",
+      "telefono": "1234567891",
+      "correo": "Juve@sena.edu.co",
       "empresa": "Haceb",
       "etiqueta": "Aprendiz"
     }
